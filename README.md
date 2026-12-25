@@ -14,8 +14,8 @@ In July 1974 the **240 D 3.0** introduced the first five-cylinder diesel engine 
 
 ## Installation
 
-1. [Download 900000115.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W115/raw/refs/heads/main/production/900000115.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000115.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W115/raw/refs/heads/main/production/900000115.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000115/workshopconfig.ini`.
 
 ## Vehicles
