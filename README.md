@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W115](previewimage.png)
 
+## History
+
+The W115 formed the working core of the Mercedes-Benz *Strich-Acht* range introduced in 1968. Four-cylinder petrol and diesel saloons shared their body with the six-cylinder W114. The combination of a roomy rear compartment and economical diesel engines made the 200 D and 220 D familiar sights on German taxi ranks.
+
+Mercedes-Benz also offered a lengthened saloon with space for three rows of seats. Hotels and hire-car operators could carry a group in one vehicle, while specialist firms such as Binz and Miesen produced ambulances on extended chassis with room for a stretcher and attendant.
+
+In July 1974 the **240 D 3.0** introduced the first five-cylinder diesel engine fitted to a series-production passenger car. The three-litre OM 617 produced 80 PS. Its unusual badge preserved the connection with the four-cylinder 240 D, even though the extra cylinder had increased capacity by a full 600 cc.
+
 ## Installation
 
 1. [Download 900000115.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W115/raw/refs/heads/main/production/900000115.zip).
